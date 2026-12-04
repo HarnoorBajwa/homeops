@@ -1,0 +1,31 @@
+# Home Assistant runtime data and credentials
+home-assistant/config/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.yaml
+
+# Build output
+build/
+cmake-build-*/
+out/
+
+# Compiled files
+*.o
+*.a
+*.so
+*.out
+
+# Logs and databases
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
